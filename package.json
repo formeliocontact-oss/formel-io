@@ -1,10 +1,10 @@
 {
-  "name": "saas-starter",
-  "version": "0.3.1",
+  "name": "formel-io",
+  "version": "0.1.0",
   "private": true,
   "author": {
-    "name": "mickasmt",
-    "url": "https://twitter.com/mickasmt"
+    "name": "formeliocontact-oss",
+    "url": "https://github.com/formeliocontact-oss"
   },
   "scripts": {
     "dev": "next dev",
@@ -13,13 +13,10 @@
     "start": "next start",
     "lint": "next lint",
     "preview": "next build && next start",
-    "postinstall": "prisma generate",
     "email": "email dev --dir emails --port 3333"
   },
   "dependencies": {
-    "@auth/prisma-adapter": "^2.4.1",
     "@hookform/resolvers": "^3.9.0",
-    "@prisma/client": "^5.17.0",
     "@radix-ui/react-accessible-icon": "^1.1.0",
     "@radix-ui/react-accordion": "^1.2.0",
     "@radix-ui/react-alert-dialog": "^1.1.1",
@@ -51,6 +48,8 @@
     "@react-email/button": "0.0.15",
     "@react-email/components": "0.0.21",
     "@react-email/html": "0.0.8",
+    "@supabase/ssr": "^0.7.0",
+    "@supabase/supabase-js": "^2.76.1",
     "@t3-oss/env-nextjs": "^0.11.0",
     "@typescript-eslint/parser": "^7.17.0",
     "@vercel/analytics": "^1.3.1",
@@ -64,7 +63,6 @@
     "lucide-react": "^0.414.0",
     "ms": "^2.1.3",
     "next": "14.2.5",
-    "next-auth": "5.0.0-beta.19",
     "next-contentlayer2": "^0.5.0",
     "next-themes": "^0.3.0",
     "prop-types": "^15.8.1",
@@ -106,7 +104,6 @@
     "prettier": "^3.3.3",
     "prettier-plugin-tailwindcss": "^0.6.5",
     "pretty-quick": "^4.0.0",
-    "prisma": "^5.17.0",
     "rehype": "^13.0.1",
     "rehype-autolink-headings": "^7.1.0",
     "rehype-pretty-code": "^0.13.2",
