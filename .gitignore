@@ -46,6 +46,9 @@ next-env.d.ts
 *.swo
 *~
 
+# Claude Code MCP (contains sensitive credentials)
+.claude/mcp.json
+
 # contentlayer
 .contentlayer
 
