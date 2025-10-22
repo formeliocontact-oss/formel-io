@@ -39,5 +39,37 @@ next-env.d.ts
 # email
 /.react-email/
 
+# IDE
 .vscode
+.idea
+*.swp
+*.swo
+*~
+
+# contentlayer
 .contentlayer
+
+# Supabase
+.supabase
+**/supabase/.branches
+**/supabase/.temp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Misc
+.turbo
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
